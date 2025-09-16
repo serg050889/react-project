@@ -1,0 +1,8 @@
+:root {
+    --font-main: "Inter", sans-serif;
+    --color-bg-light: #ffffff;
+    --color-bg-dark: #1e1e1e;
+    --color-text-light: #000;
+    --color-text-dark: #fff;
+    --color-primary: #4f46e5;
+}
